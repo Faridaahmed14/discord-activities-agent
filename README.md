@@ -157,9 +157,6 @@ Full answers: [outputs/traces.md](outputs/traces.md) (made by `python run_sample
 | Hi, what can you help me with? | none | A greeting |
 | Is Discord down? (bonus 3) | `get_discord_status()` | All systems operational |
 
-Mistakes that are still there:
-- The Linked Roles answer ends with "the role remains even after the invite expires". That sentence comes from the Community Invites tutorial, which the search also returned. The small model mixed two chunks.
-- The "Hi" answer is just a greeting and doesn't list what the agent can do.
 
 ## Bonus
 
