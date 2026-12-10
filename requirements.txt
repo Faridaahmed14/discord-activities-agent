@@ -1,0 +1,14 @@
+langgraph
+langchain-core
+langchain-ollama
+langchain-chroma
+langchain-text-splitters
+chromadb
+requests
+tzdata
+streamlit
+# bonus 1 (images)
+open_clip_torch
+torch
+pillow
+jupyter
